@@ -9,7 +9,7 @@ Desenvolvedor focado em **Front-End e Full-Stack**, construindo interfaces moder
 * 🎓 Graduado em **Sistemas para Internet** (UNIPÊ) e Cursando Pós-graduação em **Engenharia de Software com IA Generativa**
 * 💻 Experiência com desenvolvimento de interfaces em **React, Next.js, TypeScript e Tailwind CSS** integradas a APIs REST (**Django, Node.js, FastAPI e Spring Boot**)
 * 🚀 Criando produtos digitais na **CA Web Studio** (automação com IA, SaaS e soluções web para negócios)
-* 🌐 Portfólio: **[carlos-albertoo.github.io/Portf-lio](https://carlos-albertoo.github.io/Portf-lio/)**
+* 🌐 Portfólio: **[carlos-albertoo.github.io/Portfolio](https://carlos-albertoo.github.io/Portfolio/)**
 * 📍 João Pessoa, PB — Brasil
 
 ---
@@ -32,7 +32,7 @@ Desenvolvedor focado em **Front-End e Full-Stack**, construindo interfaces moder
 | :--- | :--- | :--- |
 | **[Rick and Morty Explorer](https://github.com/carlos-albertoo/wsFrontend-Fabrica26.1)** | Portal responsivo de personagens com busca e filtros (Fábrica de Software UNIPÊ). | Next.js, TypeScript, Tailwind CSS, shadcn/ui |
 | **[Korp ERP — Desafio Técnico](https://github.com/carlos-albertoo/Korp_Teste_CarlosAlberto)** | Interface web voltada para gestão empresarial com foco em organização visual e SCSS. | SCSS, Front-End, UI/UX |
-| **[Portfólio Pessoal](https://github.com/carlos-albertoo/Portf-lio)** | Meu site de portfólio em dark mode com animações em Canvas e vitrine de projetos. ([Ver online](https://carlos-albertoo.github.io/Portf-lio/)) | HTML5, CSS3, JavaScript |
+| **[Portfólio Pessoal](https://github.com/carlos-albertoo/Portfolio)** | Meu site de portfólio em dark mode com animações em Canvas e vitrine de projetos. ([Ver online](https://carlos-albertoo.github.io/Portfolio/)) | HTML5, CSS3, JavaScript |
 | **[API Pediátrica](https://github.com/carlos-albertoo/ProjetoFinal-API-Pediatrica)** | API RESTful desenvolvida em Java para gerenciamento de dados e rotinas pediátricas. | Java, Spring Boot, API REST |
 | **[ByteBank](https://github.com/carlos-albertoo/ByteBank)** | Projeto de sistema bancário com regras de negócio e modelagem orientada a objetos. | Kotlin, POO |
 | **[Sistema de Locação de Veículos](https://github.com/Thalyson-Chaves/Sistema-Locacao-Veiculos)** | Projeto colaborativo para gestão de frota, clientes e locações de veículos. | JavaScript, Web |
@@ -47,4 +47,4 @@ Desenvolvedor focado em **Front-End e Full-Stack**, construindo interfaces moder
 
 ### 📫 Vamos conversar?
 
-<p align="left"> <a href="https://carlos-albertoo.github.io/Portf-lio/" target="\_blank"> <img src="https://img.shields.io/badge/Portfólio-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Portfólio" /> </a> <a href="https://www.linkedin.com/in/carlos-alberto-br" target="\_blank"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:carliinhos1994@gmail.com"> <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p>
+<p align="left"> <a href="https://carlos-albertoo.github.io/Portfolio/" target="\_blank"> <img src="https://img.shields.io/badge/Portfólio-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Portfólio" /> </a> <a href="https://www.linkedin.com/in/carlos-alberto-br" target="\_blank"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:carliinhos1994@gmail.com"> <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p>
